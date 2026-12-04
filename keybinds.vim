@@ -25,3 +25,6 @@ nnoremap <leader>t :bot term ++rows=12<CR>
 " Espacio + g + g → lazygit en una ventana completa
 nnoremap <leader>gg :tab term ++close lazygit<CR>
 
+
+" :Comandos → abrir la lista de atajos en pantalla completa (cómodo en el celular)
+command! Comandos tabedit ~/.vim/ATAJOS.md

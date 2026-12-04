@@ -64,6 +64,8 @@ Casi todo acepta un número delante: `5j` baja 5 líneas, `3dd` borra 3 líneas.
 | `r` + letra | Reemplazar un carácter |
 | `J` | Unir la línea de abajo con esta |
 | `>>` / `<<` | Indentar / desindentar la línea |
+| `Ctrl+t` / `Ctrl+d` | (en modo inserción) Indentar / desindentar 4 espacios |
+| Backspace | Borra de a un espacio (Tab mete 4) |
 | `.` | Repetir el último cambio |
 | `u` | Deshacer |
 | `Ctrl+r` | Rehacer |
@@ -129,6 +131,7 @@ cualquier movimiento: `d$`, `y3j`, `cG`, `diw`...
 | `Espacio t` | Terminal abajo |
 | `Espacio g g` | lazygit en pantalla completa (`q` para salir) |
 | `Espacio ?` | Abrir esta lista de atajos a la derecha |
+| `:Comandos` | Abrir esta lista en pantalla completa (`:q` para cerrar) |
 
 ## Terminal dentro de vim
 
@@ -232,4 +235,6 @@ NORMAL en dorado, INSERT en verde, VISUAL en azul, REPLACE en naranja.
 | Comando | Qué hace |
 |---|---|
 | `:help tema` | Ayuda de vim sobre cualquier cosa (`:help ciw`, `:help netrw`) |
+| `:verbose set opción?` | Ver qué archivo cambió una opción (`:verbose set softtabstop?`) |
+| `:echo $MYVIMRC` | Ver qué vimrc se cargó |
 | `vimtutor` | (en la terminal) tutorial interactivo de 30 minutos |
