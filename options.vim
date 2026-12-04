@@ -1,0 +1,14 @@
+filetype plugin indent on   " detecta el lenguaje y aplica su indentación
+syntax on                   " colores de sintaxis
+
+set number                  " números de línea
+set relativenumber          " números relativos (útil para saltar: 5j, 3k)
+
+set expandtab               " Tab inserta espacios, no un tab real
+set tabstop=4               " un tab se ve como 4 espacios
+set shiftwidth=4            " >> y << indentan 4 espacios
+set softtabstop=4           " Tab/Backspace mueven de a 4
+set smartindent             " indenta solo al abrir una línea nueva
+
+set showmatch               " resalta el paréntesis que cierra
+set backspace=indent,eol,start  " Backspace borra todo normalmente
