@@ -10,6 +10,8 @@ let lspOpts = #{
       \ autoComplete: v:true,
       \ showDiagWithVirtualText: v:true,
       \ noNewlineInCompletion: v:true,
+      \ diagVirtualTextAlign: 'after',
+      \ diagVirtualTextWrap: 'truncate',
       \ }
 autocmd User LspSetup call LspOptionsSet(lspOpts)
 
@@ -45,6 +47,10 @@ nnoremap gr :LspShowReferences<CR>
 nnoremap K  :LspHover<CR>
 nnoremap [d :LspDiag prev<CR>
 nnoremap ]d :LspDiag next<CR>
+nnoremap <leader>d :LspDiag current<CR>
+nnoremap <leader>D :LspDiag show<CR>
+" En la lista de errores: Ctrl+d para cerrarla (como la terminal)
+autocmd FileType qf nnoremap <buffer> <C-d> :close<CR>
 nnoremap <leader>rn :LspRename<CR>
 nnoremap <leader>ca :LspCodeAction<CR>
 nnoremap <leader>lf :LspFormat<CR>
