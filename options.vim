@@ -17,5 +17,6 @@ set backspace=indent,eol,start  " Backspace borra todo normalmente
 let g:netrw_liststyle = 3   " vista de árbol
 let g:netrw_banner = 0      " ocultar el texto de ayuda de arriba
 let g:netrw_winsize = 25    " ancho del panel lateral (25% de la pantalla)
+let g:netrw_list_hide = '\.swp$'   " ocultar archivos swap en el explorador
 
 

@@ -12,6 +12,9 @@ nnoremap <leader>fb :Buffers<CR>
 " Espacio + e → abrir/cerrar el árbol de archivos a la izquierda
 nnoremap <leader>e :Lexplore<CR>
 
+" Dentro del árbol: Espacio + r → recargar (para ver archivos nuevos)
+autocmd FileType netrw nmap <buffer> <leader>r <Plug>NetrwRefresh
+
 " Atajo para ver atajos (LMAO) Espacio + ?
 nnoremap <leader>? :vsplit ~/.vim/ATAJOS.md<CR>
 
