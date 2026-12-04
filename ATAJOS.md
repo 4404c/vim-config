@@ -177,21 +177,37 @@ Borrar es definitivo: no hay papelera. No abras ni borres archivos `.swp`: vim l
 | `gr` | Ver dónde se usa |
 | `K` | Documentación de lo que está bajo el cursor |
 | `]d` / `[d` | Error siguiente / anterior |
+| `Espacio d` | Ver el error completo de la línea actual |
+| `Espacio D` | Lista de todos los errores del archivo (Enter salta al elegido) |
+| `Ctrl+d` (en la lista) | Cerrar la lista de errores (también `:lclose`) |
 | `Espacio r n` | Renombrar en todo el proyecto |
 | `Espacio c a` | Arreglos automáticos sugeridos |
 | `Espacio l f` | Formatear el archivo |
 | `Ctrl+o` | Volver de un `gd` |
 
-Los errores aparecen al salir del modo inserción (`Esc`), no mientras escribís.
+Los errores se muestran al final de su línea y se actualizan mientras escribís.
 Rust necesita un proyecto de Cargo (`cargo new nombre`), no un archivo suelto.
+En Rust, guardá seguido (`:w`): los errores de `cargo check` se recalculan al guardar.
+Si un error parece estar en una línea que no tiene sentido, guardá primero.
 
 ## Autocompletado (en modo inserción)
 
 | Tecla | Qué hace |
 |---|---|
-| `Ctrl+n` / `Ctrl+p` | Siguiente / anterior sugerencia |
-| `Ctrl+y` o `Enter` | Aceptar |
+| `Ctrl+n` / `Ctrl+p` | Elegir sugerencia (bajar / subir) |
+| `Tab` | Aceptar la elegida (si no elegiste ninguna, la primera) |
+| `Enter` | Aceptar la elegida; si no elegiste ninguna, salto de línea |
+| `Ctrl+Espacio` | Pedir sugerencias a mano (si dejaron de aparecer) |
 | `Esc` | Cerrar el menú |
+
+## Cierre automático (auto-pairs)
+
+| Escribís | Pasa |
+|---|---|
+| `(` `[` `{` `"` `'` | Se agrega el que cierra, con el cursor en el medio |
+| el que cierra, justo antes de uno igual | Salta por encima en vez de duplicarlo |
+| Backspace entre `()` | Borra los dos |
+| Enter entre `{}` | Abre el bloque en tres líneas con el cursor en el medio |
 
 ---
 
