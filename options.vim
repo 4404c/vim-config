@@ -12,3 +12,10 @@ set smartindent             " indenta solo al abrir una línea nueva
 
 set showmatch               " resalta el paréntesis que cierra
 set backspace=indent,eol,start  " Backspace borra todo normalmente
+
+" Explorador de archivos (netrw)
+let g:netrw_liststyle = 3   " vista de árbol
+let g:netrw_banner = 0      " ocultar el texto de ayuda de arriba
+let g:netrw_winsize = 25    " ancho del panel lateral (25% de la pantalla)
+
+

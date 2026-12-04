@@ -9,4 +9,15 @@ nnoremap <leader>ff :Files<CR>
 nnoremap <leader>fg :Rg<CR>
 nnoremap <leader>fb :Buffers<CR>
 
+" Espacio + e → abrir/cerrar el árbol de archivos a la izquierda
+nnoremap <leader>e :Lexplore<CR>
+
+" Atajo para ver atajos (LMAO) Espacio + ?
+nnoremap <leader>? :vsplit ~/.vim/ATAJOS.md<CR>
+
+" Terminal abajo Espacio + t
+nnoremap <leader>t :bot term ++rows=12<CR>
+
+" Espacio + g + g → lazygit en una ventana completa
+nnoremap <leader>gg :tab term ++close lazygit<CR>
 
