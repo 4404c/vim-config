@@ -7,7 +7,10 @@ set relativenumber          " números relativos (útil para saltar: 5j, 3k)
 set expandtab               " Tab inserta espacios, no un tab real
 set tabstop=4               " un tab se ve como 4 espacios
 set shiftwidth=4            " >> y << indentan 4 espacios
-set softtabstop=4           " Tab/Backspace mueven de a 4
+set softtabstop=0           " Backspace borra de a 1 espacio (Tab sigue metiendo 4)
+" Vim trae config propia para Python y Rust que vuelve a poner softtabstop=4;
+" esto la pisa en cualquier lenguaje
+autocmd FileType * setlocal softtabstop=0
 set smartindent             " indenta solo al abrir una línea nueva
 
 set showmatch               " resalta el paréntesis que cierra
