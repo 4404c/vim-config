@@ -126,6 +126,19 @@ cualquier movimiento: `d$`, `y3j`, `cG`, `diw`...
 | `Espacio f f` | Buscar archivos por nombre (fzf) |
 | `Espacio f g` | Buscar texto dentro de los archivos (ripgrep) |
 | `Espacio f b` | Elegir entre archivos abiertos |
+| `Espacio t` | Terminal abajo |
+| `Espacio g g` | lazygit en pantalla completa (`q` para salir) |
+| `Espacio ?` | Abrir esta lista de atajos a la derecha |
+
+## Terminal dentro de vim
+
+| Tecla | Qué hace |
+|---|---|
+| `Ctrl+w w` | Saltar entre la terminal y el código |
+| `Ctrl+w N` | Modo normal en la terminal: scrollear y copiar (`i` para volver a escribir) |
+| `exit` o `Ctrl+d` | Cerrar la terminal |
+
+Dentro de la terminal, `Ctrl+w` es de vim, no de bash.
 
 ## Dentro de fzf
 
@@ -147,7 +160,12 @@ cualquier movimiento: `d$`, `y3j`, `cG`, `diw`...
 | `d` | Crear carpeta |
 | `D` | Borrar |
 | `R` | Renombrar |
+| `mf` | Marcar archivo (para borrar varios: marcar, `D`, `a`) |
+| `Espacio r` o `Ctrl+l` | Recargar (ver archivos nuevos, por ejemplo después de `cargo build`) |
+| `a` | Mostrar / ocultar los archivos `.swp` |
 | `i` | Cambiar el estilo de vista |
+
+Borrar es definitivo: no hay papelera. No abras ni borres archivos `.swp`: vim los maneja solo.
 
 ---
 

@@ -13,7 +13,8 @@ nnoremap <leader>fb :Buffers<CR>
 nnoremap <leader>e :Lexplore<CR>
 
 " Dentro del árbol: Espacio + r → recargar (para ver archivos nuevos)
-autocmd FileType netrw nmap <buffer> <leader>r <Plug>NetrwRefresh
+" (<nowait>: no esperar a ver si escribís "Espacio r n" de renombrar)
+autocmd FileType netrw nmap <buffer> <nowait> <leader>r <Plug>NetrwRefresh
 
 " Atajo para ver atajos (LMAO) Espacio + ?
 nnoremap <leader>? :vsplit ~/.vim/ATAJOS.md<CR>
