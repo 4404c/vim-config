@@ -7,5 +7,6 @@ Plug 'junegunn/fzf.vim'             " comandos listos: :Files, :Rg, :Buffers
 Plug 'itchyny/lightline.vim'        " barra de estado
 Plug 'itchyny/vim-gitbranch'        " le dice a lightline en qué rama de git estás
 Plug 'yegappan/lsp'                 " cliente LSP (habla con rust-analyzer y pylsp)
+Plug 'LunarWatcher/auto-pairs'     " cierra solo ( [ { " '
 
 call plug#end()
