@@ -28,3 +28,33 @@ nnoremap <leader>gg :tab term ++close lazygit<CR>
 
 " :Comandos → abrir la lista de atajos en pantalla completa (cómodo en el celular)
 command! Comandos tabedit ~/.vim/ATAJOS.md
+
+" --- Mover líneas / bloques con Alt+flechas o Alt+j/k (como en VS Code) ---
+" Hacer que la terminal reconozca Alt+j / Alt+k
+execute "set <A-j>=\ej"
+execute "set <A-k>=\ek"
+set ttimeout ttimeoutlen=50
+
+" Visual (V + flechas): mover el bloque seleccionado, mantiene la selección
+vnoremap <A-j> :m '>+1<CR>gv=gv
+vnoremap <A-k> :m '<-2<CR>gv=gv
+vnoremap <A-Down> :m '>+1<CR>gv=gv
+vnoremap <A-Up> :m '<-2<CR>gv=gv
+
+" Normal: mover la línea actual
+nnoremap <A-j> :m .+1<CR>==
+nnoremap <A-k> :m .-2<CR>==
+nnoremap <A-Down> :m .+1<CR>==
+nnoremap <A-Up> :m .-2<CR>==
+
+" Insert: mover la línea actual sin salir de insert
+inoremap <A-j> <Esc>:m .+1<CR>==gi
+inoremap <A-k> <Esc>:m .-2<CR>==gi
+inoremap <A-Down> <Esc>:m .+1<CR>==gi
+inoremap <A-Up> <Esc>:m .-2<CR>==gi
+
+" --- Indentar en modo visual sin perder la selección (como en VS Code) ---
+vnoremap > >gv
+vnoremap < <gv
+vnoremap <Tab> >gv
+vnoremap <S-Tab> <gv

@@ -132,6 +132,8 @@ cualquier movimiento: `d$`, `y3j`, `cG`, `diw`...
 | `Espacio g g` | lazygit en pantalla completa (`q` para salir) |
 | `Espacio ?` | Abrir esta lista de atajos a la derecha |
 | `:Comandos` | Abrir esta lista en pantalla completa (`:q` para cerrar) |
+| `Alt ↑/↓` o `Alt j/k` | Mover la línea actual, o el bloque seleccionado con `V` (también en insert) |
+| `Tab` / `Shift Tab` (en visual) | Indentar / desindentar las líneas seleccionadas, sin perder la selección (también `>` y `<`) |
 
 ## Terminal dentro de vim
 
